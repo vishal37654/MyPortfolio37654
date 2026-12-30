@@ -31,7 +31,7 @@
   <a href="https://github.com/vishal37654/MyPortfolio37654">
     <img src="https://img.shields.io/github/repo-size/vishal37654/MyPortfolio37654?style=flat-square&color=38BDF8&labelColor=0D141C" alt="Repo Size" />
   </a>
-  <a href="https://www.linkedin.com/in/vishalomprakash-/">
+  <a href="https://www.linkedin.com/in/vishal-omprakash-/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D141C" alt="LinkedIn" />
   </a>
   <a href="mailto:vishalprakash9372@gmail.com">
@@ -227,7 +227,7 @@ npm run dev
   <h3>Vishal O — Trainee Software Engineer @ Aadasteck</h3>
   <p>Building scalable full-stack systems across <strong>React.js</strong>, <strong>Spring Boot</strong>, <strong>.NET (C#)</strong> &amp; <strong>SQL Server</strong>.</p>
 
-  <a href="https://www.linkedin.com/in/vishalomprakash-/">
+  <a href="https://www.linkedin.com/in/vishal-omprakash-/">
     <img src="https://img.shields.io/badge/LinkedIn-Vishal_O-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/vishal37654">

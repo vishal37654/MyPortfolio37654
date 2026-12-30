@@ -49,9 +49,8 @@ export const RESUME = {
   whatsapp: "https://wa.me/919384607733",
   email: "vishalprakash9372@gmail.com",
   emailHref: "mailto:vishalprakash9372@gmail.com",
-  linkedin: "https://www.linkedin.com/in/vishalomprakash-/",
-  // Note: GitHub URL was not listed in vishal-resume.pdf; update this handle if yours differs
-  github: "https://github.com/vishalomprakash",
+  linkedin: "https://www.linkedin.com/in/vishal-omprakash-/",
+  github: "https://github.com/vishal37654",
   resumePdf: "/vishal-resume.pdf",
   summary:
     "Engineering graduate and Trainee Software Engineer with hands-on experience building full-stack web applications using React.js, Spring Boot, .NET, and SQL Server. Sole developer on a Vendor Portal product and an F&B management system — owning schema design, REST API development, and responsive UI delivery. Strong foundation in Java, TypeScript, and database operations; seeking a software engineering role to build scalable, production-grade systems.",
